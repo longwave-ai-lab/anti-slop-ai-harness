@@ -1,19 +1,26 @@
-# Anti-Slop AI Harness: 4-Layer Deterministic Rules, Linters & Skills for AI Engineers & Vibe Builders
+# Anti-Slop AI Harness
 
-![Anti-Slop AI Harness - 4-Layer Deterministic Rules, Linters & Skills for AI Engineers & Vibe Builders](assets/banner.png)
+Four-layer deterministic rules, <= 200-line root constitutions, and standalone exit-code-1 Node.js linters for Claude Code, Cursor, Google Antigravity, and ChatGPT.
 
-> **Stop AI Hallucinations, "Yes-Man" Sycophancy, Context-Window Decay, Robotic Copywriting, and Cheap Sci-Fi UI Clutter in 30 Seconds.**
-> **Plug-and-Play `<= 200-Line` Progressive Disclosure Constitution, Standalone Node.js Linters (`exit code 1`), and `2x2 Adversarial Matrix` Gate for Google Antigravity (`GEMINI.md` / `SKILL.md`), Cursor (`.cursor/rules/*.mdc`), Claude Code (`CLAUDE.md` / `.claude/skills`), and ChatGPT.**
-
-[![License: MIT](https://img.shields.io/badge/Starter_License-MIT-10B981.svg)](LICENSE)
-[![Version](https://img.shields.io/badge/version-1.0.0-D97706.svg)](https://github.com/longwave-ai-lab/anti-slop-ai-harness/releases/tag/v1.0.0)
+[![License: MIT](https://img.shields.io/badge/License-MIT-4B5563.svg)](LICENSE)
 [![Security: Grade A](https://img.shields.io/badge/Skills_Directory-Grade_A_(100%2F100)-059669.svg)](https://www.skillsdirectory.com/skills/longwave-ai-lab-benchmark-first-protocol)
-[![Platforms](https://img.shields.io/badge/Platforms-Antigravity_%7C_Cursor_%7C_Claude_Code_%7C_ChatGPT-007EC6.svg)](#-30-second-installation-guide-zero-coding-required)
-[![Languages](https://img.shields.io/badge/Languages-English_%26_Ti%E1%BA%BFng_Vi%E1%BB%87t-7C3AED.svg)](#-ph%E1%BA%A7n-ti%E1%BA%BFng-vi%E1%BB%87t-d%C3%A0nh-cho-ng%C6%B0%E1%BB%9Di-vi%E1%BB%87t-kh%C3%B4ng-bi%E1%BA%BFt-code)
+[![Platforms](https://img.shields.io/badge/Platforms-Claude_Code_%7C_Cursor_%7C_Antigravity-374151.svg)](#-30-second-installation-guide-zero-coding-required)
 
-[**⚡ 30-Second Quickstart**](#-30-second-installation-guide-zero-coding-required) | [**🧪 30-Second Acid Test**](#-the-30-second-acid-test) | [**🔬 Before vs. After Teardowns**](#-three-real-world-before-vs-after-teardowns) | [**📦 Free vs. Pro ($19)**](#-whats-inside-free-starter-pack-vs-pro-full-harness-19) | [**🇻🇳 Tiếng Việt**](#-ph%E1%BA%A7n-ti%E1%BA%BFng-vi%E1%BB%87t-d%C3%A0nh-cho-ng%C6%B0%E1%BB%9Di-vi%E1%BB%87t-kh%C3%B4ng-bi%E1%BA%BFt-code)
+```bash
+npx --yes github:longwave-ai-lab/anti-slop-ai-harness init .
+npx --yes github:longwave-ai-lab/anti-slop-ai-harness --check
+node scripts/lint_benchmark_first.mjs BENCHMARK-AUDIT.md
+```
+
+```text
+[PASS] Module 01 linter verified benchmark audit record (0 violations)
+```
+
+[Quickstart](#-30-second-installation-guide-zero-coding-required) | [Acid Test](#-the-30-second-acid-test) | [Teardowns](#-three-real-world-before-vs-after-teardowns) | [Free vs. Pro](#-whats-inside-free-starter-pack-vs-pro-full-harness-19) | [Tiếng Việt](#-ph%E1%BA%A7n-ti%E1%BA%BFng-vi%E1%BB%87t-d%C3%A0nh-cho-ng%C6%B0%E1%BB%9Di-vi%E1%BB%87t-kh%C3%B4ng-bi%E1%BA%BFt-code)
 
 ---
+
+![Anti-Slop AI Harness - 4-Layer Deterministic Rules, Linters & Skills for AI Engineers & Vibe Builders](assets/banner.png)
 
 ### 🧪 The 30-Second Acid Test
 
