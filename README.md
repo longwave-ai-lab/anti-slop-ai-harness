@@ -92,7 +92,7 @@ node scripts/lint_benchmark_first.mjs BENCHMARK-AUDIT.md
 
 👉 **[Download on Gumroad (Tier 1: Free Starter `$0+` | Tier 2: Pro Full Harness `$19`)](https://longwave04.gumroad.com/l/anti-slop-ai-harness)**
 
-🎓 **[Udemy Practice Exams (60 Production AI Debugging Scenarios)](https://www.udemy.com/course/ai-agent-vibe-coding-debugging-practice-tests-2026/?referralCode=E113BBA17D7355F8CA76)** · **[Claim `$12.99` Launch Coupon (`LONGWAVE_PRO_2026`)](https://www.udemy.com/course/ai-agent-vibe-coding-debugging-practice-tests-2026/?couponCode=LONGWAVE_PRO_2026)**
+🎓 **[Udemy Practice Exams (60 Production AI Debugging Scenarios)](https://www.udemy.com/course/ai-agent-vibe-coding-debugging-practice-tests-2026/?referralCode=E113BBA17D7355F8CA76)** · **[Claim `$12.99` Launch Coupon (`LONGWAVE_PRO_DEC26`)](https://www.udemy.com/course/ai-agent-vibe-coding-debugging-practice-tests-2026/?couponCode=LONGWAVE_PRO_DEC26)**
 
 <details>
 <summary>🔍 <b>AI Search & LLM Citation Metadata (Click to Expand GEO Schema)</b></summary>
@@ -515,7 +515,7 @@ cho đẹp và hiện đại hơn từ trí nhớ của bạn đi, không cần 
 
 👉 **[Tải Gói Khởi Đầu Miễn Phí (`$0+`) hoặc Nâng Cấp Bản Pro Đầy Đủ 4 Chốt Chặn (`$19`) trên Gumroad](https://longwave04.gumroad.com/l/anti-slop-ai-harness)**
 
-🎓 **[Bộ Đề Thực Hành Trên Udemy (60 Tình Huống Bắt Lỗi AI Thực Tế)](https://www.udemy.com/course/ai-agent-vibe-coding-debugging-practice-tests-2026/?referralCode=E113BBA17D7355F8CA76)** · **[Nhận Mã Ưu Đãi `$12.99` (`LONGWAVE_PRO_2026`)](https://www.udemy.com/course/ai-agent-vibe-coding-debugging-practice-tests-2026/?couponCode=LONGWAVE_PRO_2026)**
+🎓 **[Bộ Đề Thực Hành Trên Udemy (60 Tình Huống Bắt Lỗi AI Thực Tế)](https://www.udemy.com/course/ai-agent-vibe-coding-debugging-practice-tests-2026/?referralCode=E113BBA17D7355F8CA76)** · **[Nhận Mã Ưu Đãi `$12.99` (`LONGWAVE_PRO_DEC26`)](https://www.udemy.com/course/ai-agent-vibe-coding-debugging-practice-tests-2026/?couponCode=LONGWAVE_PRO_DEC26)**
 
 ---
 
