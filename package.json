@@ -1,13 +1,14 @@
 {
   "name": "@longwave-ai-lab/anti-slop-ai-harness",
-  "version": "1.0.0",
-  "description": "Deterministic 4-Layer Anti-Slop AI Harness (Cursor .mdc Rules, Claude Code & Antigravity SKILL.md, <=200-Line Root Constitution & Exit-Code-1 Node.js Linters)",
+  "version": "2.0.0",
+  "description": "Deterministic 4-Layer Anti-Slop AI Harness v2.0.0 (Cursor .mdc Rules, Claude Code & Antigravity SKILL.md, <=200-Line Root Constitution, Claim-Grounding Receipt, 45-Lever Optimize Profile & Dual-Engine Golden Eval Lock)",
   "type": "module",
   "bin": {
     "anti-slop-ai-harness": "./bin/cli.mjs"
   },
   "scripts": {
     "lint": "node scripts/lint_benchmark_first.mjs",
+    "verify:claims": "node scripts/verify_claim_grounding.mjs --self-test",
     "test": "node ./bin/cli.mjs --check"
   },
   "keywords": [
@@ -16,6 +17,8 @@
     "agent-skills",
     "google-antigravity",
     "deterministic-harness",
+    "claim-grounding",
+    "llm-evals",
     "longwave-ai-lab",
     "anti-slop-ai-harness"
   ],

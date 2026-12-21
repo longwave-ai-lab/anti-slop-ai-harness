@@ -1,6 +1,6 @@
 ---
 name: benchmark-first-protocol
-version: 1.0.0
+version: 2.0.0
 description: "Mandatory Multi-Archetype World-Class Benchmark Protocol. Activate on every critique, design iteration, copy edit, or architectural decision to prevent memory-only guessing and enforce live web benchmarking against Apple HIG, Stripe, Linear, Pentagram, Kinfolk, Vox, Cloudflare, and AWS Well-Architected."
 ---
 

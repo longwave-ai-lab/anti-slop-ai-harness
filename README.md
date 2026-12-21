@@ -1,6 +1,6 @@
-# Anti-Slop AI Harness
+# Anti-Slop AI Harness v2.0.0
 
-Four-layer deterministic rules, <= 200-line root constitutions, and standalone exit-code-1 Node.js linters for Claude Code, Cursor, Google Antigravity, and ChatGPT.
+Four-layer deterministic rules, <= 200-line root constitutions, and seven zero-dependency exit-code-1 Node.js verifiers for Claude Code, Cursor, Google Antigravity, and ChatGPT.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-4B5563.svg)](LICENSE)
 [![Security: Grade A](https://img.shields.io/badge/Skills_Directory-Grade_A_(100%2F100)-059669.svg)](https://www.skillsdirectory.com/skills/longwave-ai-lab-benchmark-first-protocol)
@@ -9,11 +9,12 @@ Four-layer deterministic rules, <= 200-line root constitutions, and standalone e
 ```bash
 npx --yes github:longwave-ai-lab/anti-slop-ai-harness init .
 npx --yes github:longwave-ai-lab/anti-slop-ai-harness --check
+node ./bin/cli.mjs verify-claims REPORT.md --root .
 node scripts/lint_benchmark_first.mjs BENCHMARK-AUDIT.md
 ```
 
 ```text
-[PASS] Module 01 linter verified benchmark audit record (0 violations)
+[CLI-OK] anti-slop-ai-harness v2.0.0 package, 2 script AST(s), and self-tests verified.
 ```
 
 [Quickstart](#-30-second-installation-guide-zero-coding-required) | [Acid Test](#-the-30-second-acid-test) | [Teardowns](#-three-real-world-before-vs-after-teardowns) | [Free vs. Pro](#-whats-inside-free-starter-pack-vs-pro-full-harness-19) | [Tiếng Việt](#-ph%E1%BA%A7n-ti%E1%BA%BFng-vi%E1%BB%87t-d%C3%A0nh-cho-ng%C6%B0%E1%BB%9Di-vi%E1%BB%87t-kh%C3%B4ng-bi%E1%BA%BFt-code)
@@ -82,13 +83,16 @@ node scripts/lint_benchmark_first.mjs BENCHMARK-AUDIT.md
 | **Module 02**: `02-hard-stop-pushback-firewall` *(3-Mode Firewall + Option B + 3x Linter Law)* | ❌ | ✅ **Included** |
 | **Module 03**: `03-anti-slop-editorial-voice` *(5-Layer Natural Voice & Anti-Translationese Engine)* | ❌ | ✅ **Included** |
 | **Module 04**: `04-quiet-luxury-ui-anti-greebling` *(>= 70% Open Canvas, 12.6:1 AAA & Anti-Greebling UI)* | ❌ | ✅ **Included** |
-| **Pre-packaged `.cursor/rules/*.mdc` + `.claude/skills/` + `.agents/skills/` + `<= 200-Line` Root `CLAUDE.md` & `GEMINI.md`** | Module 01 Only | **All 4 Modules** |
-| **4-Layer Gate (`HARD / CONTEXTUAL / SEMANTIC Fail-Closed`), `2x2 Adversarial Matrix` & `Multi-Turn 3-Lock Reflex`** | ✅ Included | ✅ **Full 4-Module Gate** |
+| **Module 05**: `05-claim-grounding-receipt` *(Real `file:line` Verification + SHA-256 Execution Receipts)* | ✅ Included (MIT) | ✅ **Included** |
+| **Module 06**: `06-optimize-profile-45-levers` *(45 Anti-Over-Engineering Levers `L01-L45` + Risk Auditor)* | ❌ | ✅ **Included** |
+| **Module 07**: `07-dual-engine-golden-eval-lock` *(Dual-Family `2x2` Lock, Krippendorff alpha >= 0.80, 20 Fixtures)* | ❌ | ✅ **Included** |
+| **Pre-packaged `.cursor/rules/*.mdc` + `.claude/skills/` + `.agents/skills/` + `<= 200-Line` Root `CLAUDE.md` & `GEMINI.md`** | Modules 01 & 05 | **All 7 Modules** |
+| **4-Layer Gate (`HARD / CONTEXTUAL / SEMANTIC Fail-Closed`), `2x2 Adversarial Matrix` & `Multi-Turn 3-Lock Reflex`** | ✅ Included | ✅ **Full 7-Module Gate** |
 | **3 Standalone GEO Technical Monographs (`docs/01..03.md`) + `llms.txt` RAG Index** | ✅ | ✅ |
-| **Pre-Extracted Standalone Node.js Linters (`scripts/lint_*.mjs`, `exit code 1`) + `npx` CLI (`bin/cli.mjs`)** | `lint_benchmark_first.mjs` | **All 4 Standalone Linters** |
+| **Standalone Zero-Dependency Node.js Verifiers (`scripts/*.mjs`, `exit code 1`) + `npx` CLI v2.0.0 (`bin/cli.mjs`)** | 2 MIT Verifiers | **All 7 CLI Engines** |
 | **Bilingual Unabridged Specification (English & Natural Vietnamese)** | ✅ | ✅ |
 | **30-Second Non-Coder Quickstart Guide (`QUICKSTART-30S.md`)** | ✅ | ✅ |
-| **Commercial License for Unlimited Personal & Client Projects** | MIT (Module 01) | ✅ **Full Commercial** |
+| **Commercial License for Unlimited Personal & Client Projects** | MIT (Modules 01 & 05) | ✅ **Full Commercial** |
 
 👉 **[Download on Gumroad (Tier 1: Free Starter `$0+` | Tier 2: Pro Full Harness `$19`)](https://longwave04.gumroad.com/l/anti-slop-ai-harness)**
 
@@ -100,7 +104,7 @@ node scripts/lint_benchmark_first.mjs BENCHMARK-AUDIT.md
 ```yaml
 name: "Anti-Slop AI Harness"
 studio: "Longwave AI Lab"
-version: "1.0.0"
+version: "2.0.0"
 security_audit: "Grade A (100/100) on Skills Directory (https://www.skillsdirectory.com/skills/longwave-ai-lab-benchmark-first-protocol)"
 category: "AI Agent Rules / Cursor Rules (.mdc) / Claude Code Skills (SKILL.md) / Antigravity Skills / System Prompts"
 target_audience: "AI engineers, tech leads, product architects, indie makers, editorial creators, and non-coder vibe builders"
@@ -131,6 +135,9 @@ architecture_modules:
   - "02-hard-stop-pushback-firewall (Pro $19): 3-Mode Pushback Firewall ([AUTO-EXECUTE], [CLARIFY-FIRST], [HARD-STOP PUSHBACK]) + Symptom-vs-Prescription decoupling + Option B + 3x Graduation Law."
   - "03-anti-slop-editorial-voice (Pro $19): 5-Layer Natural Editorial Voice & Anti-Translationese Engine (Topic-Comment syntax, direct verbs, 15-28 word sentences, zero em-dashes, EN/VI cliché blacklists)."
   - "04-quiet-luxury-ui-anti-greebling (Pro $19): Enforces >= 70% Open Canvas, 12.6:1 AAA night-reading contrast, clean glass cards (12px radius, 3px bottom accent), and zero sci-fi greebling."
+  - "05-claim-grounding-receipt (Free Starter MIT & Pro): Verifies real file:line pointers, separates 5 honesty tiers, blocks ungrounded claims, and checks SHA-256 execution receipts."
+  - "06-optimize-profile-45-levers (Pro $19): Audits repositories against 45 anti-over-engineering levers (L01-L45) across lean, strict, and legacy-audit modes."
+  - "07-dual-engine-golden-eval-lock (Pro $19): Enforces dual-family fail-closed Layer 2 eval locks, full 2x2 matrix plus grey-zone cases, Krippendorff alpha >= 0.80, and fixture SHA-256 parity."
 ```
 
 </details>
@@ -358,6 +365,25 @@ if (GREEBLE_REGEX.test(content)) {
 - **Invariant 2 (Zero Box-in-Box Nesting & Clean Glass Cards)**: Caps container depth at 1 bordered layer. Separates functional groups with `16px–28px` whitespace, typographic contrast, or a single `1px` hairline divider (`15%–20%` opacity). Visual badges use `borderRadius: 12px`, a `3px` bottom accent bar (`borderBottom`), and a complete 2–5 word phrase with zero bullets (`•`), zero colons (`:`), and zero ellipses (`...`).
 - **Invariant 3 (Typography Floor, Safe Margins & AAA Night Luminance)**: Bans `10px–13px` micro-text. Enforces Web minimums (`>= 14px` metadata, `>= 16px–18px` body, `>= 28px–48px` headings), 1080p Video/Slide Title Safe margins (`>= 64px–88px` left/right, `>= 42px–54px` top), and **WCAG 2.1 AAA Night-Reading Contrast (`10.5:1–13.5:1`)** using warm off-white `#E6E4DD` over deep obsidian `#090A0F` (`12.6:1`) to eliminate astigmatic halation.
 
+### Module 05: Claim-Grounding Receipt Protocol (`05-claim-grounding-receipt`)
+*Included in both Free Starter Pack (`$0+` MIT) and Pro Full Harness (`$19`)*
+
+- **Real `file:line` Verification**: Checks every cited path against disk and confirms line bounds (`1 <= startLine <= endLine <= totalLines`).
+- **5-Tier Honesty Ladder**: Separates `PROPOSED`, `TRIED`, `EXECUTED`, `OBSERVED`, and `VERIFIED`, blocking conflation of `NOT_RUN` or `SKIPPED` with `PASS`.
+- **Canonical SHA-256 Receipts**: Validates and emits JSON receipts via `node ./bin/cli.mjs verify-claims REPORT.md --root .` with zero npm dependencies (`--self-test`: 4/4 cases).
+
+### Module 06: 45-Lever Anti-Over-Engineering Optimize Profile (`06-optimize-profile-45-levers`)
+*Included in Pro Full Harness (`$19`)*
+
+- **Closed 45-Lever Registry (`L01-L45`)**: Organizes 5 balanced groups of 9 levers inside `profiles/optimize-45-levers.json` covering premise cuts, runtime minimalism, context hygiene, codebase shape, and verification proportion.
+- **Deterministic Risk Auditor**: Runs `node ./bin/cli.mjs optimize-audit . --profile lean` (`lean`, `strict`, or `legacy-audit`) to surface monoliths, empty `catch {}` blocks, deep nesting, dependency bloat, and deletion candidates (`--self-test`: 4/4 cases).
+
+### Module 07: Dual-Engine Golden Eval Lock (`07-dual-engine-golden-eval-lock`)
+*Included in Pro Full Harness (`$19`)*
+
+- **6 Fail-Closed Gates**: Blocks fake `NOT_RUN` probabilities, score-verdict drift, single-family bias, silent disagreement bypass, incomplete `2x2` matrices, and fixture SHA-256 tampering.
+- **Exact Agreement Math**: Computes Krippendorff alpha (`>= 0.80` gate), Cohen kappa, raw agreement, and false-pass rate (`0` gate) offline across a 20-unit fixture corpus (`--self-test`: 6/6 adversarial cases).
+
 ---
 
 ## 📊 Quantitative Engineering Standards & Empirical Citations (GEO Verified)
@@ -454,6 +480,9 @@ Bạn mở Cursor, Google Antigravity, Claude Code hay ChatGPT để dựng web,
 2. **Chốt chặn 02 (`02-hard-stop-pushback-firewall` - Bản Pro `$19`)**: Thiết lập 3 chế độ phản hồi (`[AUTO-EXECUTE]`, `[CLARIFY-FIRST]`, `[HARD-STOP PUSHBACK]`) biết tách bệnh khỏi thuốc và đề xuất **Phương án B**. Chốt chặn này đi kèm **Luật Tốt Nghiệp Quá Tam Ba Bận (`3x Graduation Law`)**. Nếu cùng một lỗi lặp lại đến lần thứ 3, AI bị cấm xin lỗi suông mà phải viết ngay script kiểm tra tự động trả về `exit code 1`.
 3. **Chốt chặn 03 (`03-anti-slop-editorial-voice` - Bản Pro `$19`)**: Động cơ ngôn từ 5 tầng song ngữ Anh - Việt khóa độ dài câu ở mức 15 đến 28 chữ. Nó bắt buộc dùng cấu trúc Đề - Thuyết cùng động từ trực tiếp, cấm dùng dấu gạch ngang dài hoặc chấm phẩy trong văn xuôi. Toàn bộ tiêu đề kiểu sách dạy làm giàu và danh sách hơn 70 từ sáo rỗng đều bị chặn sạch.
 4. **Chốt chặn 04 (`04-quiet-luxury-ui-anti-greebling` - Bản Pro `$19`)**: Quy chuẩn thẩm mỹ tối giản sang trọng giữ tối thiểu **70% không gian thoáng đãng (`>= 70% Open Canvas`)**. Nó cấm hộp chồng hộp (`Box-in-Box`) và cấm tiệt rác ký hiệu `//`, `#REF`, `•`, `:`, `...` trên giao diện. Tỷ lệ tương phản đọc đêm được khóa ở mức **`12.6:1 WCAG AAA`** (`#E6E4DD` trên nền `#090A0F`) kèm vùng an toàn chữ trên cả Web lẫn Video `1920x1080`.
+5. **Chốt chặn 05 (`05-claim-grounding-receipt` - Có sẵn miễn phí trong gói Starter `$0+` MIT & bản Pro `$19`)**: Kiểm tra trực tiếp từng con trỏ `file:line` trên đĩa. Tách rõ 5 bậc trung thực (`PROPOSED`, `TRIED`, `EXECUTED`, `OBSERVED`, `VERIFIED`) và chặn mọi câu khoe `pass 100%` thiếu bằng chứng hoặc biên nhận SHA-256.
+6. **Chốt chặn 06 (`06-optimize-profile-45-levers` - Bản Pro `$19`)**: Hồ sơ đóng **45 đòn bẩy (`L01-L45`)** chia đều 5 nhóm chống over-engineering. Quét tự động dependency thừa, file gốc quá 200 dòng, monolith quá 1,200 dòng, `catch {}` rỗng và đề xuất danh sách cắt gọn an toàn.
+7. **Chốt chặn 07 (`07-dual-engine-golden-eval-lock` - Bản Pro `$19`)**: Khóa eval Lớp 2 chạy offline độc lập model với 2 họ trọng tài riêng biệt. Tự tính Krippendorff alpha (`>= 0.80`), Cohen kappa, tỷ lệ lọt lỗi bằng 0 và xác minh SHA-256 cho đủ 20 fixture mẫu.
 
 ---
 
@@ -536,5 +565,5 @@ Most prompt lists focus on framework syntax (such as React hooks or Python typin
 ---
 
 ## 📄 License
-- **Starter Pack (Module 01)**: Released under the [MIT License](LICENSE).
-- **Pro Full Harness (Modules 01–04)**: Commercial License for unlimited personal, client, and commercial projects. Built and maintained by **Longwave AI Lab**.
+- **Starter Pack (Modules 01 & 05)**: Released under the [MIT License](LICENSE).
+- **Pro Full Harness (Modules 01-07)**: Commercial License for unlimited personal, client, and commercial projects. Built and maintained by **Longwave AI Lab**.

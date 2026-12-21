@@ -2,10 +2,10 @@
 > **Zero Coding Required - Cầm Tay Chỉ Việc Cho Người Không Biết Lập Trình**
 
 Thank you for downloading the **Anti-Slop AI Harness - Free Starter Pack**!
-This starter pack includes **Module 01 (`01-benchmark-first-protocol`)** pre-formatted for Google Antigravity, Cursor, Claude Code, and ChatGPT, plus the **3 Bilingual GEO Technical Monographs (`docs/01..03.md`)**.
+This starter pack includes **Module 01 (`01-benchmark-first-protocol`)** and **Module 05 (`05-claim-grounding-receipt`)** pre-formatted for Google Antigravity, Cursor, Claude Code, and ChatGPT, plus the **3 Bilingual GEO Technical Monographs (`docs/01..03.md`)**.
 
 Cảm ơn bạn đã tải **Anti-Slop AI Harness - Gói Khởi Đầu Miễn Phí**!
-Gói này bao gồm **Quy chuẩn 01 (`01-benchmark-first-protocol`)** giúp trị dứt điểm bệnh AI tự đoán mò bằng trí nhớ tĩnh, kèm trọn bộ **3 Chuyên khảo Kỹ thuật Chuyên sâu (`docs/01..03.md`)**.
+Gói này bao gồm **Quy chuẩn 01 (`01-benchmark-first-protocol`)** chống đoán mò bằng trí nhớ tĩnh, **Quy chuẩn 05 (`05-claim-grounding-receipt`)** kiểm chứng bằng chứng `file:line` và SHA-256, kèm trọn bộ **3 Chuyên khảo Kỹ thuật (`docs/01..03.md`)**.
 
 ---
 
@@ -40,10 +40,21 @@ Copy and paste the prompt below right after installing to see the immediate cogn
 
 ---
 
+## v2.0.0 CLI Commands (Starter MIT)
+
+```bash
+npx --yes github:longwave-ai-lab/anti-slop-ai-harness init .
+npx --yes github:longwave-ai-lab/anti-slop-ai-harness --check
+node ./bin/cli.mjs verify-claims REPORT.md --root .
+node ./bin/cli.mjs verify-claims --self-test
+```
+
 ## ⭐ Enjoying the Starter Pack?
 - If this rule improved your AI's output, please leave a **★★★★★ (5-Star) rating** on [Gumroad](https://longwave04.gumroad.com/l/anti-slop-ai-harness) or star the GitHub repository!
-- Ready for the full system? Upgrade to the **[Pro Full Harness ($19)](https://longwave04.gumroad.com/l/anti-slop-ai-harness)** to unlock:
-  - **Module 02 (`02-hard-stop-pushback-firewall`)**: 3-Mode Pushback Firewall (stops AI from blindly executing bad ideas and proposes Option B) + 3x Graduation Law.
-  - **Module 03 (`03-anti-slop-editorial-voice`)**: 5-Layer Natural Editorial Voice & Anti-Translationese Engine (crisp 15–28 word sentences, zero AI clichés, natural Vietnamese Topic-Comment syntax).
-  - **Module 04 (`04-quiet-luxury-ui-anti-greebling`)**: Quiet Luxury UI Minimalism (`>= 70% Open Canvas`, `12.6:1 WCAG 2.1 AAA` night contrast, zero `//` or `#REF` sci-fi clutter, zero nested boxes).
+- Ready for the full 7-module system? Upgrade to the **[Pro Full Harness ($19)](https://longwave04.gumroad.com/l/anti-slop-ai-harness)** to unlock:
+  - **Module 02 (`02-hard-stop-pushback-firewall`)**: 3-Mode Pushback Firewall and 3x Graduation Law.
+  - **Module 03 (`03-anti-slop-editorial-voice`)**: 5-Layer Natural Editorial Voice and Anti-Translationese Engine.
+  - **Module 04 (`04-quiet-luxury-ui-anti-greebling`)**: Quiet Luxury UI Minimalism (`>= 70% Open Canvas`, `12.6:1` WCAG AAA).
+  - **Module 06 (`06-optimize-profile-45-levers`)**: Closed 45-lever anti-over-engineering profile (`lean`, `strict`, `legacy-audit`).
+  - **Module 07 (`07-dual-engine-golden-eval-lock`)**: Dual-engine fail-closed Layer 2 eval lock with Krippendorff alpha `>= 0.80` and 20-unit fixture corpus.
 
